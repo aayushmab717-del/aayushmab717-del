@@ -1,4 +1,17 @@
-## Hi there 👋
+## Hi there 👋, I'm Aayushma
+I am a 1st-semester **BSc. CSIT** student in Nepal, building my foundation in computer science, programming logic, and web development.
+
+## What I'm Currently Learning
+**Programming:** C Programming (logic building, loops, arrays, functions)
+**Web Basics:** HTML & CSS
+**Tools:** Git, GitHub, VS Code, Linux basics
+
+#### Repository Guide
+-'csit-1st-sem'- Lab exercises and practice problems
+
+#### Connect With Me
+-Email: aayushmab717@gmail.com
+
 
 <!--
 **aayushmab717-del/aayushmab717-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
